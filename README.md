@@ -68,3 +68,13 @@ images/
 Project under active development.
 
 The goal is to build practical infrastructure automation utilities inspired by enterprise production environments.
+
+## Engineering Philosophy
+
+This repository is built around five engineering principles:
+
+- Reliability over shortcuts
+- Automation whenever it adds value
+- Observability before assumptions
+- Continuous improvement
+- Knowledge sharing
